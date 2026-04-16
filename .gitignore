@@ -1,0 +1,16 @@
+*.pro.user*
+build*/
+debug/
+release/
+Makefile*
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+config.ini
+img/

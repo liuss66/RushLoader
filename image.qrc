@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Image/bt_n.png</file>
+        <file>Image/bt_p.png</file>
+        <file>Image/icon.ico</file>
+        <file>Image/m_1.png</file>
+        <file>Image/m_2.png</file>
+        <file>Image/m_3.png</file>
+        <file>Image/m_4.png</file>
+        <file>Image/m_5.png</file>
+        <file>Image/m_6.png</file>
+        <file>Image/bg.png</file>
+        <file>Image/alipay.jpg</file>
+        <file>Image/weixin.jpg</file>
+        <file>Image/shang.png</file>
+        <file>Image/centre.png</file>
+        <file>Image/01.png</file>
+        <file>Image/02.png</file>
+        <file>Image/03.png</file>
+        <file>Image/liuss.jpg</file>
+        <file>Image/m_logo.png</file>
+    </qresource>
+</RCC>
